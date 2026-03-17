@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Igrejas - CCB</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f7f9;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #1a237e;
+        }
+
+        #busca {
+            width: 100%;
+            padding: 15px;
+            font-size: 1rem;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-sizing: border-box;
+        }
+
+        .grid-igrejas {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid #1a237e;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #1a237e;
+        }
+
+        .card p {
+            margin: 5px 0;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .btn-rota {
+            display: inline-block;
+            margin-top: 15px;
+            color: #1a237e;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8rem;
+            border: 1px solid #1a237e;
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+
+        .btn-rota:hover {
+            background: #1a237e;
+            color: white;
+        }
+
+        .voltar {
+            display: inline-block;
+            margin-bottom: 20px;
+            text-decoration: none;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="voltar">Voltar para Início</a>
+
+        <header>
+        <h1>Casas de Orações</h1>
+        <p>Encontre a congregação mais próxima de você</p>
+        </header>
+
+        <input type="text" id="busca" placeholder="Digite o nome do bairro ou cidade..." onkeyup="Filtrar()">
+        <div class="grid-igrejas" id="listaIgrejas">
+            <div class="card">
+                <h3>Aeronautas - Lagoa Santa</h3>
+                <p><strong>Endereço:</strong> Rua Coronel Dirceu Paiva Guimarães, 705</p>
+                <p><strong>Cultos:</strong> Terça e Sábado 19:30h</p>
+                <a href="https://www.google.com/maps/search/Congregação+Cristã+Aeronautas"target="_blank" class="btn-rota">VER NO MAPA</a>
+            </div>
+
+            <div class="card">
+                <h3>Vila Nova - Curvelo</h3>
+                <p><strong>Endereço:</strong> Rua Santa Luzia, 95</p>
+                <p><strong>Cultos:</strong> Quarta e Sábado 19:30h</p>
+                <a href="https://maps.app.goo.gl/h2uP3C3c1kFyp7KQ7" target="_blank" class="btn-rota">VER NO MAPA</a>
+            </div>
+
+            <div class="card">
+                <h3>Vila Maria - Lagoa Santa</h3>
+                <p><strong>Endereço:</strong> Rua Nossa Sra. das Graças, 123</p>
+                <p><strong>Cultos:</strong> Segunda e Sábado 19:30h</p>
+                <a href="https://maps.app.goo.gl/yHqyxbvjf2sNgbkX7" target="_blank" class="btn-rota">VER NO MAPA</a>
+            </div>
+
+            <div class="card">
+                <h3>Lundicéia(central) - Lagoa Santa</h3>
+                <p><strong>Endereço:</strong> Al. Dinamarca, 540</p>
+                <p><strong>Cultos:</strong> Domingo e Quarta 19:30h</p>
+                <a href="https://maps.app.goo.gl/FG5ue3ETFGQA3Ug39" target="_blank" class="btn-rota">VER NO MAPA</a>
+            </div>
+
+            <div class="card">
+                <h3>Confins - Confins</h3>
+                <p><strong>Endereço:</strong> Rua Lapa Vermelha, 56</p>
+                <p><strong>Cultos:</strong> Domingo 18:30h ou 19:00h e Quarta 19:30h</p>
+                <a href="https://maps.app.goo.gl/Yiuo3AUvrYtoqFNq6" target="_blank" class="btn-rota">VER NO MAPA</a>
+            </div>
+
+            <div class="card">
+                <h3>Vila Canadá(central) - Belo Horizonte</h3>
+                <p><strong>Endereço:</strong> Rua Iça, 650</p>
+                <p><strong>Cultos:</strong> Dom: 18:30h Seg: 15:00h Qua: 20:00h Sáb: 19:30h</p>
+                <a href="https://maps.app.goo.gl/hPKWHA1QK7jYCpG7A" target="_blank" class="btn-rota">VER NO MAPA</a>
+            </div>
+
+            <div class="card">
+                <h3>Nazaré - Belo Horizonte</h3>
+                <p><strong>Endereço:</strong> Rua Um, 295b</p>
+                <p><strong>Cultos:</strong> Ter: 15:00h Qui: 19:30h Sáb: 19:30h Dom: 18:30h</p>
+                <a href="https://maps.app.goo.gl/ScQaPgHcRxhddLd6A" target="_blank" class="btn-rota">VER NO MAPA</a>
+            </div>
+
+            <div class="card">
+                <h3>Jardim Guanabara - Belo Horizonte</h3>
+                <p><strong>Endereço:</strong> Rua Des. Wagner Bueno, 417</p>
+                <p><strong>Cultos:</strong> Seg: 19:00h Sáb: 19:00h</p>
+                <a href="https://maps.app.goo.gl/FGtdyvyHiQck3NZj6" target="_blank" class="btn-rota">VER NO MAPA</a>
+            </div>
+
+            <div class="card">
+                <h3>Nova Granada - Belo Horizonte</h3>
+                <p><strong>Endereço:</strong> Rua Jaboticabal, 102</p>
+                <p><strong>Cultos:</strong> Seg: 19:30h Sáb: 19:30h</p>
+                <a href="https://maps.app.goo.gl/NF7vrt7LZctTAeL76" target="_blank" class="btn-rota">VER NO MAPA</a>
+            </div>
+
+            <div class="card">
+                <h3>Jaraguá - Belo Horizonte</h3>
+                <p><strong>Endereço:</strong> Rua Cana Verde, 120</p>
+                <p><strong>Cultos:</strong> Sex: 19:30h</p>
+                <a href="https://maps.app.goo.gl/Az7b4nsmDHtXTY8Q9" target="_blank" class="btn-rota">VER NO MAPA</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        function Filtrar() {
+            let input = document.getElementById('busca').value.toLowerCase();
+            let cards = document.getElementsByClassName('card');
+
+            for (let i = 0; i < cards.length; i++) {
+                let conteudoCard = cards[i].innerText.toLowerCase();
+                if (conteudoCard.includes(input)) {
+                    cards[i].style.display = "";
+                } else {
+                    cards[i].style.display = "none";
+                }
+            }
+        }
+
+        console.log("O sistem de busca foi carregado com sucesso!");
+    </script>
+</body>
+</html>
